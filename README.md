@@ -9,7 +9,7 @@ Soy Ingeniero Informático Full-Stack desde 2012, soy programador y farmeador de
 - **Bases de Datos** 💽
 - **Redes & Infraestructura** 📠
 - **Nube (Cloud)** ☁️
-- **Agentes de IA & Skills** 🤖 *(por razones de fuerza mayor)*
+- **Agentes de IA, MCP, Sugagents,Skills** 🤖 *(por razones de fuerza mayor)*
 
 ### Micelaneos
 - 📚 Lectura constante
